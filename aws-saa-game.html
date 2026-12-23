@@ -1,0 +1,40 @@
+---
+layout: default
+title: "AWS SAA recall games"
+permalink: /play/aws-saa/
+game: true
+description: "Three small games for remembering AWS Solutions Architect Associate topics: predict where a request stops, hunt the deciding keyword, and recall answers with spaced repetition."
+---
+<section class="lab-section">
+  <div class="container" data-aws-game>
+    <div class="section-head">
+      <p class="eyebrow">~/play/aws-saa</p>
+      <h1 class="section-title">{% include t.html en="Remember it by playing" vi="Chơi để nhớ" %}</h1>
+      <p class="notes-sub">{% include t.html en="Reading feels like learning, but pulling an answer out of your own memory is what makes it stay. In each game you commit to an answer before you see the explanation. Your progress is kept only in this browser." vi="Đọc thì có cảm giác là đã học, nhưng tự lôi câu trả lời ra khỏi trí nhớ mới giúp nhớ lâu. Ở trò nào bạn cũng phải chốt câu trả lời trước khi xem giải thích. Tiến độ chỉ lưu trong trình duyệt này." %}</p>
+    </div>
+
+    <article class="lab-card" id="gatekeeper">
+      <header class="lab-head">
+        <h2 class="lab-title">{% include t.html en="Gatekeeper" vi="Người gác cổng" %}</h2>
+        <p class="lab-lede">{% include t.html en="Read the rules, predict what the client sees, then watch where the request stops. The setup changes every round." vi="Đọc các rule, đoán xem khách sẽ thấy gì, rồi xem request dừng ở đâu. Mỗi lượt là một cấu hình khác." %}</p>
+      </header>
+      <div class="ag-body"><div data-gate></div></div>
+    </article>
+
+    <article class="lab-card" id="keyword-hunter">
+      <header class="lab-head">
+        <h2 class="lab-title">{% include t.html en="Keyword hunter" vi="Thợ săn từ khóa" %}</h2>
+        <p class="lab-lede">{% include t.html en="Exam scenarios hide one phrase that decides everything. Find it first, then choose the solution." vi="Tình huống trong đề luôn giấu một cụm từ quyết định tất cả. Tìm ra nó trước, rồi mới chọn giải pháp." %}</p>
+      </header>
+      <div class="ag-body"><div data-hunt></div></div>
+    </article>
+
+    <article class="lab-card" id="recall-cards">
+      <header class="lab-head">
+        <h2 class="lab-title">{% include t.html en="Recall cards" vi="Thẻ nhớ" %}</h2>
+        <p class="lab-lede">{% include t.html en="Answer from memory, then grade yourself honestly. Cards you know return after 1, 3, 7, 14 and 30 days; cards you miss come back right away." vi="Trả lời theo trí nhớ, rồi tự chấm thật lòng. Thẻ đã nhớ sẽ quay lại sau 1, 3, 7, 14 và 30 ngày; thẻ bị quên quay lại ngay." %}</p>
+      </header>
+      <div class="ag-body"><div data-cards></div></div>
+    </article>
+  </div>
+</section>

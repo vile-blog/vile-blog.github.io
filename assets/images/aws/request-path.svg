@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">
+  <defs><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#3ee089"/></marker><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ffb454"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#7fd4ff"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ff7b72"/></marker></defs>
+  <rect width="760" height="320" rx="12" fill="#0d0f10"/>
+  <rect x="1" y="1" width="758" height="318" rx="11" fill="none" stroke="rgba(232,232,230,0.16)"/>
+  <text x="380" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#e8e8e6">A web request has to pass two guards</text>
+  <rect x="24" y="112" width="110" height="56" rx="8" fill="#1a1d1f" stroke="#7fd4ff"/>
+  <text x="79" y="137" text-anchor="middle" font-size="12" fill="#e8e8e6">browser</text>
+  <text x="79" y="154" text-anchor="middle" font-size="10" fill="#868c92">internet</text>
+  <rect x="172" y="58" width="564" height="186" rx="8" fill="none" stroke="rgba(232,232,230,0.16)" stroke-dasharray="5 4"/>
+  <text x="186" y="78" text-anchor="start" font-size="11" fill="#868c92">subnet</text>
+  <rect x="196" y="104" width="140" height="72" rx="8" fill="#1a1d1f" stroke="#ffb454"/>
+  <text x="266" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#ffb454">network ACL</text>
+  <text x="266" y="146" text-anchor="middle" font-size="10.5" fill="#e8e8e6">stateless</text>
+  <text x="266" y="162" text-anchor="middle" font-size="10" fill="#868c92">allow + deny</text>
+  <rect x="376" y="104" width="140" height="72" rx="8" fill="#1a1d1f" stroke="#3ee089"/>
+  <text x="446" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#3ee089">security group</text>
+  <text x="446" y="146" text-anchor="middle" font-size="10.5" fill="#e8e8e6">stateful</text>
+  <text x="446" y="162" text-anchor="middle" font-size="10" fill="#868c92">allow only</text>
+  <rect x="566" y="104" width="146" height="72" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="639" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#e8e8e6">EC2 instance</text>
+  <text x="639" y="146" text-anchor="middle" font-size="10.5" fill="#e8e8e6">httpd on port 80</text>
+  <text x="639" y="162" text-anchor="middle" font-size="10" fill="#868c92">is it listening?</text>
+  <line x1="134" y1="128" x2="194" y2="128" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <line x1="336" y1="128" x2="374" y2="128" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <line x1="516" y1="128" x2="564" y2="128" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <path d="M639 176V212H79V170" fill="none" stroke="#7fd4ff" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#b)"/>
+  <text x="446" y="206" text-anchor="middle" font-size="10" fill="#3ee089">reply: remembered</text>
+  <text x="266" y="206" text-anchor="middle" font-size="10" fill="#ffb454">reply: checked again</text>
+  <text x="380" y="272" text-anchor="middle" font-size="12" fill="#ffb454">dropped by a guard  =  timeout</text>
+  <text x="380" y="296" text-anchor="middle" font-size="12" fill="#7fd4ff">reached the server, nothing listening  =  connection refused</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">
+  <defs><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#3ee089"/></marker><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ffb454"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#7fd4ff"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ff7b72"/></marker></defs>
+  <rect width="760" height="330" rx="12" fill="#0d0f10"/>
+  <rect x="1" y="1" width="758" height="328" rx="11" fill="none" stroke="rgba(232,232,230,0.16)"/>
+  <text x="380" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#e8e8e6">Who holds the keys?</text>
+  <rect x="30" y="56" width="335" height="240" rx="8" fill="#14171a" stroke="rgba(232,232,230,0.16)"/>
+  <rect x="395" y="56" width="335" height="240" rx="8" fill="#14171a" stroke="rgba(232,232,230,0.16)"/>
+  <text x="197" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#e8e8e6">Classic account</text>
+  <text x="562" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#e8e8e6">New sign-up</text>
+  <rect x="112" y="100" width="170" height="42" rx="8" fill="#1a1d1f" stroke="#ffb454"/>
+  <text x="197" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#ffb454">root user</text>
+  <text x="197" y="133" text-anchor="middle" font-size="10" fill="#868c92">email + password</text>
+  <line x1="197" y1="142" x2="197" y2="172" stroke="#ffb454" stroke-width="1.6" marker-end="url(#a)"/>
+  <rect x="112" y="174" width="170" height="38" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="197" y="197" text-anchor="middle" font-size="12" fill="#e8e8e6">AWS account</text>
+  <line x1="160" y1="212" x2="122" y2="236" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <line x1="234" y1="212" x2="272" y2="236" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <rect x="52" y="238" width="140" height="40" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="122" y="255" text-anchor="middle" font-size="11" fill="#e8e8e6">IAM user</text>
+  <text x="122" y="270" text-anchor="middle" font-size="10" fill="#868c92">console + CLI</text>
+  <rect x="202" y="238" width="140" height="40" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="272" y="255" text-anchor="middle" font-size="11" fill="#e8e8e6">IAM role</text>
+  <text x="272" y="270" text-anchor="middle" font-size="10" fill="#868c92">temporary</text>
+  <rect x="477" y="100" width="170" height="42" rx="8" fill="#1a1d1f" stroke="#3ee089"/>
+  <text x="562" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#3ee089">AWS Builder ID</text>
+  <text x="562" y="133" text-anchor="middle" font-size="10" fill="#868c92">Google, GitHub, email</text>
+  <line x1="562" y1="142" x2="562" y2="172" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <rect x="477" y="174" width="170" height="38" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="562" y="197" text-anchor="middle" font-size="12" fill="#e8e8e6">project</text>
+  <line x1="525" y1="212" x2="487" y2="236" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <line x1="599" y1="212" x2="637" y2="236" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <rect x="417" y="238" width="140" height="40" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="487" y="255" text-anchor="middle" font-size="11" fill="#e8e8e6">IAM user</text>
+  <text x="487" y="270" text-anchor="middle" font-size="10" fill="#ffb454">programmatic only</text>
+  <rect x="567" y="238" width="140" height="40" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="637" y="255" text-anchor="middle" font-size="11" fill="#e8e8e6">IAM role</text>
+  <text x="637" y="270" text-anchor="middle" font-size="10" fill="#868c92">temporary</text>
+  <text x="380" y="317" text-anchor="middle" font-size="11" fill="#868c92">no root user is created on the right, so there is no root to sign in as</text>
+</svg>

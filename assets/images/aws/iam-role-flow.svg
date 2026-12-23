@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">
+  <defs><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#3ee089"/></marker><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ffb454"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#7fd4ff"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ff7b72"/></marker></defs>
+  <rect width="760" height="330" rx="12" fill="#0d0f10"/>
+  <rect x="1" y="1" width="758" height="328" rx="11" fill="none" stroke="rgba(232,232,230,0.16)"/>
+  <text x="380" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#e8e8e6">A badge instead of a password</text>
+  <rect x="30" y="62" width="330" height="104" rx="8" fill="#14171a" stroke="#3ee089"/>
+  <text x="195" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#3ee089">IAM role</text>
+  <rect x="46" y="98" width="142" height="52" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="117" y="119" text-anchor="middle" font-size="11" fill="#e8e8e6">trust policy</text>
+  <text x="117" y="137" text-anchor="middle" font-size="9.5" fill="#868c92">who wears it: EC2</text>
+  <rect x="202" y="98" width="142" height="52" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="273" y="119" text-anchor="middle" font-size="11" fill="#e8e8e6">permissions</text>
+  <text x="273" y="137" text-anchor="middle" font-size="9.5" fill="#868c92">what it opens: S3</text>
+  <line x1="195" y1="166" x2="195" y2="212" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <text x="206" y="194" text-anchor="start" font-size="10" fill="#868c92">instance profile</text>
+  <rect x="100" y="214" width="190" height="60" rx="8" fill="#1a1d1f" stroke="rgba(232,232,230,0.16)"/>
+  <text x="195" y="239" text-anchor="middle" font-size="12" font-weight="700" fill="#e8e8e6">EC2 instance</text>
+  <text x="195" y="258" text-anchor="middle" font-size="10" fill="#868c92">no access key on disk</text>
+  <rect x="470" y="90" width="250" height="60" rx="8" fill="#1a1d1f" stroke="#ffb454"/>
+  <text x="595" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffb454">instance metadata</text>
+  <text x="595" y="134" text-anchor="middle" font-size="10" fill="#868c92">temporary credentials, rotated</text>
+  <rect x="470" y="214" width="250" height="60" rx="8" fill="#1a1d1f" stroke="#7fd4ff"/>
+  <text x="595" y="239" text-anchor="middle" font-size="12" font-weight="700" fill="#7fd4ff">Amazon S3</text>
+  <text x="595" y="258" text-anchor="middle" font-size="10" fill="#868c92">aws s3 ls</text>
+  <line x1="290" y1="228" x2="468" y2="142" stroke="#ffb454" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="402" y="200" text-anchor="start" font-size="10" fill="#ffb454">1. get credentials</text>
+  <line x1="290" y1="250" x2="468" y2="250" stroke="#3ee089" stroke-width="1.6" marker-end="url(#g)"/>
+  <text x="379" y="242" text-anchor="middle" font-size="10" fill="#3ee089">2. signed request</text>
+  <text x="380" y="308" text-anchor="middle" font-size="11" fill="#868c92">create the role in IAM, attach it from EC2</text>
+</svg>

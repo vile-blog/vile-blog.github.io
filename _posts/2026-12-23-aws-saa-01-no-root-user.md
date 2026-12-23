@@ -23,6 +23,8 @@ The clue was in the console itself: it said "New Project" and had buttons for ma
 
 Think of an apartment building. In the classic setup, you own the building and hold a master key that opens every door: that is root. In the new setup, you rent a furnished apartment. You have your own key and you can live there comfortably, but there is no master key in your drawer, because somebody else runs the building. I was standing at the front desk asking for a key that had never been cut.
 
+![A classic AWS account is owned by a root user; an account from the new sign-up is owned by an AWS Builder ID and has no root user](/assets/images/aws/root-vs-builder-id.svg)
+
 > **Read the error literally.** "Does not exist" and "wrong password" are different problems. I would have saved time by believing the message instead of retyping my email.
 {: .callout .callout-key}
 
@@ -57,6 +59,8 @@ Tôi đoán ngay là mình gõ nhầm. Nhưng thông báo đâu có nói sai m�
 Manh mối nằm ngay trong console: nó ghi "New Project" và có các nút quản lý project, quản lý team. Đó là giao diện của tài khoản tạo theo luồng đăng ký mới của AWS. Theo [tài liệu của AWS](https://docs.aws.amazon.com/accounts/latest/reference/sign-up-for-aws.html), luồng này hoàn toàn không tạo root user. Thay vào đó, một AWS Builder ID sẽ sở hữu project.
 
 Hãy hình dung một tòa chung cư. Với kiểu cũ, bạn là chủ tòa nhà và giữ chiếc chìa khóa vạn năng mở được mọi cánh cửa: đó là root. Với kiểu mới, bạn thuê một căn hộ đầy đủ nội thất. Bạn có chìa khóa riêng và sống thoải mái, nhưng trong ngăn kéo không có chìa vạn năng nào, vì tòa nhà do người khác vận hành. Còn tôi thì đang đứng ở quầy lễ tân, đòi một chiếc chìa chưa từng được làm ra.
+
+![Tài khoản AWS kiểu cũ do root user sở hữu; tài khoản đăng ký kiểu mới do AWS Builder ID sở hữu và không có root user](/assets/images/aws/root-vs-builder-id.svg)
 
 > **Hãy đọc thông báo lỗi đúng theo nghĩa đen.** "Không tồn tại" và "sai mật khẩu" là hai vấn đề khác nhau. Nếu tin vào thông báo thay vì gõ lại email, tôi đã đỡ mất thời gian.
 {: .callout .callout-key}

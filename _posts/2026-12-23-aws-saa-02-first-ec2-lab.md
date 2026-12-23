@@ -25,6 +25,8 @@ The word to remember is **stateful**. If the guard lets a visitor in, the visito
 
 A network ACL is the other firewall, and it guards a whole subnet instead of one instance. It is **stateless**: it forgets everyone, so traffic has to be allowed in both directions. It is also the one that can say no.
 
+![A request passes the network ACL, then the security group, then reaches the server; the reply is remembered by the security group but checked again by the network ACL](/assets/images/aws/request-path.svg)
+
 | | Security group | Network ACL |
 |---|---|---|
 | Protects | An instance (its network interface) | A whole subnet |
@@ -83,6 +85,8 @@ This is the part I would keep if I could keep only one. A fresh server has no pe
 
 A role is a badge the server wears instead. It has two halves. The **trust policy** says who may wear the badge, here the EC2 service. The **permissions policy** says which doors it opens, here S3. The server fetches temporary credentials from the instance metadata service, and AWS replaces them before they expire. The AWS CLI and SDKs find them on their own.
 
+![An IAM role reaches the instance through an instance profile; the instance gets temporary credentials from the metadata service and uses them to call S3](/assets/images/aws/iam-role-flow.svg)
+
 I lost a few minutes here too. After creating the role I sat on the IAM page looking for a "Next" button to attach it. There isn't one. You create the role in IAM, but you attach it from the EC2 side, under **Actions → Security → Modify IAM role**. Behind the scenes, the role is delivered in a container called an **instance profile**, which the console creates for you. An instance has one role at a time, and you can change it without a restart.
 
 To check which badge the server is wearing, ask it:
@@ -100,6 +104,8 @@ aws s3 ls
 Stopping an instance is like closing the shop for the night. You no longer pay for the compute, but the disk (an EBS volume) is still there and still costs money. When you start it again, the automatically assigned public IP address has usually changed. If the address must stay the same, you need an Elastic IP, or better, a DNS name in front of a load balancer.
 
 Terminating is demolishing the shop. The instance is gone for good, and by default its root volume goes with it. Extra volumes that you attached yourself usually stay behind and keep costing money. That is why my last step was to look at the Volumes page and not just at the word "Terminated".
+
+![Stopping keeps the disks and lets the instance start again; terminating deletes the root volume by default and cannot be undone](/assets/images/aws/stop-vs-terminate.svg)
 
 ## Eight questions in the exam's style
 
@@ -249,6 +255,8 @@ Two or three options are usually easy to discard, and the last two are separated
 
 What stays with me is that the lab took less time than understanding it. Clicking the buttons taught me where things are; getting stuck taught me why they are there. I'll keep breaking things in the next one.
 
+To make it stick, I turned these ideas into [three small recall games](/play/aws-saa/).
+
 </div>
 <div data-lang-content="vi" markdown="1">
 
@@ -267,6 +275,8 @@ Security group là firewall gắn với một máy. Của tôi có hai rule chi�
 Từ cần nhớ là **stateful**. Bác bảo vệ đã cho khách vào thì khách ra về không bị kiểm tra lại. Vì vậy web server vẫn trả lời được khách ngay cả khi không có outbound rule nào. Thứ nó không làm được khi thiếu outbound rule là tự mở kết nối ra ngoài, chẳng hạn để tải một gói phần mềm.
 
 Network ACL là lớp firewall còn lại, canh cả một subnet thay vì một máy. Nó **stateless**: không nhớ ai cả, nên phải cho phép lưu lượng ở cả hai chiều. Nó cũng là lớp duy nhất trong hai lớp biết nói "không".
+
+![Request đi qua network ACL, rồi security group, rồi tới server; chiều trả lời được security group nhớ, nhưng bị network ACL kiểm tra lại](/assets/images/aws/request-path.svg)
 
 | | Security group | Network ACL |
 |---|---|---|
@@ -326,6 +336,8 @@ Nếu chỉ được giữ lại một phần của bài lab, tôi sẽ giữ ph
 
 Role là tấm thẻ mà server đeo thay cho cái đó. Nó có hai nửa. **Trust policy** nói ai được đeo thẻ, ở đây là dịch vụ EC2. **Permissions policy** nói thẻ mở được cửa nào, ở đây là S3. Server lấy credentials tạm thời từ instance metadata service, và AWS thay chúng trước khi hết hạn. AWS CLI và các SDK tự tìm thấy chúng.
 
+![IAM role tới máy qua instance profile; máy lấy credentials tạm thời từ metadata service rồi dùng chúng để gọi S3](/assets/images/aws/iam-role-flow.svg)
+
 Tôi cũng mất vài phút ở đây. Tạo role xong, tôi ngồi ở trang IAM tìm nút "Next" để gắn nó vào máy. Không có nút đó. Bạn tạo role trong IAM, nhưng phải gắn từ phía EC2, ở **Actions → Security → Modify IAM role**. Ở phía sau, role được chuyển đến máy qua một lớp vỏ tên là **instance profile**, do console tạo sẵn cho bạn. Mỗi máy chỉ có một role tại một thời điểm, và bạn đổi được mà không cần khởi động lại.
 
 Muốn biết server đang đeo thẻ nào thì cứ hỏi nó:
@@ -343,6 +355,8 @@ aws s3 ls
 Stop một máy giống như đóng cửa tiệm qua đêm. Bạn không còn trả tiền cho phần tính toán, nhưng ổ đĩa (EBS volume) vẫn còn đó và vẫn tốn tiền. Khi bật lại, địa chỉ IP public được cấp tự động thường đã đổi. Nếu địa chỉ phải giữ nguyên, bạn cần Elastic IP, hoặc tốt hơn là một tên miền trỏ vào load balancer.
 
 Terminate là đập luôn cửa tiệm. Máy mất hẳn, và theo mặc định root volume cũng mất theo. Những ổ đĩa bạn tự gắn thêm thì thường ở lại và tiếp tục tốn tiền. Vì vậy bước cuối của tôi là nhìn vào trang Volumes, chứ không chỉ nhìn chữ "Terminated".
+
+![Stop giữ lại ổ đĩa và bật lại được; terminate mặc định xóa root volume và không hoàn tác được](/assets/images/aws/stop-vs-terminate.svg)
 
 ## Tám câu hỏi theo phong cách đề thi
 
@@ -491,5 +505,7 @@ Thường có hai hoặc ba phương án dễ loại, và hai phương án cuố
 | "Fixed public IP address" | Elastic IP |
 
 Điều đọng lại với tôi là làm bài lab tốn ít thời gian hơn hiểu nó. Bấm nút giúp tôi biết mọi thứ nằm ở đâu; bị kẹt mới giúp tôi biết vì sao chúng ở đó. Bài sau tôi sẽ tiếp tục làm hỏng thêm vài thứ nữa.
+
+Để nhớ lâu hơn, tôi đã biến những ý này thành [ba trò chơi nhỏ](/play/aws-saa/).
 
 </div>
