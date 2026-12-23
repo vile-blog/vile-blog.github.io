@@ -384,7 +384,7 @@ body.pal-lock {
 }
 
 .g-label {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 10px;
   fill: var(--text-tertiary);
   pointer-events: none;
@@ -415,7 +415,7 @@ body.pal-lock {
   transform: translate(-50%, -100%);
   max-width: 280px;
   padding: 6px 10px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   line-height: 1.4;
   color: var(--text-primary);
@@ -430,7 +430,7 @@ body.pal-lock {
   flex-wrap: wrap;
   gap: 8px 22px;
   margin-top: 14px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   color: var(--text-tertiary);
 }
@@ -501,7 +501,7 @@ body.pal-lock {
 
 .toc-title {
   margin-bottom: 10px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -656,7 +656,7 @@ mark.hl.is-flash {
 .hl-pop-del {
   margin-left: auto;
   padding: 4px 10px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   color: #ff7b72;
   border-radius: var(--radius-sm);
@@ -698,7 +698,7 @@ mark.hl.is-flash {
   bottom: 24px;
   z-index: 90;
   padding: 8px 14px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 13px;
   color: var(--text-primary);
   background: var(--surface);
@@ -763,7 +763,7 @@ mark.hl.is-flash {
 .hl-item-acts button,
 .hl-foot-btn {
   padding: 5px 11px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   color: var(--text-secondary);
   border: 1px solid var(--border-strong);
@@ -859,7 +859,7 @@ mark.hl.is-flash {
   bottom: 28px;
   z-index: 400;
   padding: 9px 16px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12.5px;
   color: #e8e8e6;
   background: var(--term-surface);
@@ -893,7 +893,7 @@ mark.hl.is-flash {
 .post-content blockquote.callout::before {
   display: block;
   margin-bottom: 6px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -1117,7 +1117,7 @@ mark.hl.is-flash {
 .rm-copy-link {
   margin-top: 26px;
   padding: 6px 12px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12.5px;
   color: var(--text-secondary);
   border: 1px solid var(--border-strong);
@@ -1167,13 +1167,13 @@ mark.hl.is-flash {
 }
 
 .post-nav-dir {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   color: var(--accent);
 }
 
 .post-nav-title {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 0.95rem;
   font-weight: 700;
   line-height: 1.35;
@@ -1213,7 +1213,7 @@ mark.hl.is-flash {
 }
 
 .related-name {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-weight: 700;
   font-size: 0.95rem;
   color: var(--text-primary);
@@ -1266,7 +1266,7 @@ mark.hl.is-flash {
   right: 16px;
   z-index: 210;
   padding: 6px 12px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   color: var(--text-secondary);
   background: var(--surface);
@@ -1526,7 +1526,7 @@ html.hacker ::selection {
   align-items: center;
   gap: 4px;
   padding: 6px 10px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   color: #e8e8e6;
   background: var(--term-surface);
   border: 1px solid var(--term-border);

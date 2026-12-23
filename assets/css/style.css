@@ -49,7 +49,7 @@
   --radius-lg: 14px;
 
   --font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Be Vietnam Pro", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
 
   --container: 1120px;
   --nav-h: 72px;
@@ -135,7 +135,7 @@ h2,
 h3,
 h4 {
   margin: 0;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-weight: 700;
   letter-spacing: -0.01em;
 }
@@ -304,7 +304,7 @@ input:focus-visible {
 .nav-links a {
   position: relative;
   padding: 8px 14px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 14px;
   color: var(--text-secondary);
   border-radius: var(--radius-sm);
@@ -462,7 +462,7 @@ input:focus-visible {
 
 .chat-panel-title {
   margin-left: 6px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   color: var(--term-text-dim);
   flex: 1;
@@ -488,7 +488,7 @@ input:focus-visible {
 }
 
 .chat-line {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   color: var(--term-code-kw);
   margin-bottom: 10px;
@@ -512,7 +512,7 @@ input:focus-visible {
   padding: 10px 12px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--term-border);
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 13px;
   color: #e8e8e6;
   transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
@@ -695,7 +695,7 @@ input:focus-visible {
 .hero-ctas { animation-delay: 0.37s; }
 
 .hero-kicker {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 14px;
   color: var(--accent);
   margin-bottom: 20px;
@@ -727,7 +727,7 @@ input:focus-visible {
      cursor — a lone flex item — onto a third line by itself, orphaned. A
      plain inline flow keeps the cursor glued to whatever word precedes it
      (no whitespace between them in the markup), on the same line, always. */
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: clamp(1.05rem, 2vw, 1.3rem);
   color: var(--text-secondary);
   margin-bottom: 22px;
@@ -769,7 +769,7 @@ input:focus-visible {
   gap: 8px;
   padding: 13px 24px;
   border-radius: var(--radius-sm);
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 14px;
   font-weight: 500;
   border: 1px solid transparent;
@@ -945,7 +945,7 @@ section {
 }
 
 .stat-value {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 2rem;
   color: var(--accent);
   line-height: 1;
@@ -955,11 +955,11 @@ section {
   margin-top: 6px;
   font-size: 13px;
   color: var(--text-tertiary);
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
 }
 
 .skills-label {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 13px;
   color: var(--text-tertiary);
   margin-bottom: 14px;
@@ -972,7 +972,7 @@ section {
 }
 
 .tag-pill {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 13px;
   color: var(--text-secondary);
   padding: 7px 13px;
@@ -1076,7 +1076,7 @@ section {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12.5px;
   color: var(--text-secondary);
   padding: 6px 10px;
@@ -1313,7 +1313,7 @@ section {
 
 .rm-status {
   margin-bottom: 8px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -1381,7 +1381,7 @@ section {
 .rm-more {
   margin-top: 12px;
   padding: 0;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 11.5px;
   font-weight: 600;
   color: var(--accent);
@@ -1541,7 +1541,7 @@ body.rm-lock {
 }
 
 .rm-ext-links a {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12.5px;
   color: var(--text-secondary);
   padding: 6px 12px;
@@ -1574,7 +1574,7 @@ body.rm-lock {
   flex-wrap: wrap;
   gap: 8px 28px;
   margin-top: 40px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   color: var(--text-secondary);
 }
@@ -1750,7 +1750,7 @@ body.rm-lock {
 }
 
 .blog-title {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 1.15rem;
   color: var(--text-primary);
   margin-bottom: 8px;
@@ -1810,7 +1810,7 @@ body.rm-lock {
   align-items: center;
   gap: 8px;
   margin-top: 32px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 14px;
   color: var(--accent);
 }
@@ -1869,7 +1869,7 @@ body.rm-lock {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: clamp(1.1rem, 2.4vw, 1.5rem);
   color: var(--text-primary);
   padding: 16px 26px;
@@ -1909,7 +1909,7 @@ footer.site-footer {
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12.5px;
   color: var(--text-tertiary);
 }
@@ -2047,7 +2047,7 @@ footer.site-footer {
 
 .notes-empty {
   color: var(--text-tertiary);
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 13px;
   padding: 24px 0;
   border-top: 1px solid var(--border);
@@ -2081,7 +2081,7 @@ footer.site-footer {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 13px;
   color: var(--text-tertiary);
   margin-bottom: 40px;
@@ -2112,7 +2112,7 @@ footer.site-footer {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 13px;
   color: var(--text-tertiary);
 }
